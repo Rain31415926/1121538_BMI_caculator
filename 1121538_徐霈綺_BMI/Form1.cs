@@ -16,6 +16,12 @@ namespace _1121538_徐霈綺_BMI
         {
             InitializeComponent();
 
+            cmbHeightUnit.Items.AddRange(new string[] { "cm", "m", "in" });
+            cmbHeightUnit.SelectedIndex = 0;
+
+            cmbWeightUnit.Items.AddRange(new string[] { "kg", "lb" });
+            cmbWeightUnit.SelectedIndex = 0;
+
             // 讓使用者可以使用鍵盤操作
             this.AcceptButton = btnCalculate; // 綁定 Enter 鍵為計算
             this.ActiveControl = txtHeight;    // 預設游標停留在身高輸入框
@@ -32,8 +38,23 @@ namespace _1121538_徐霈綺_BMI
             {
                 if (height > 0 && weight > 0)
                 {
-                    double heightInMeters = height / 100.0;
-                    double bmi = weight / (heightInMeters * heightInMeters);
+                    double heightInMeters = height;
+                    if (cmbHeightUnit.SelectedItem.ToString() == "cm")
+                    {
+                        heightInMeters = height / 100.0;
+                    }
+                    else if (cmbHeightUnit.SelectedItem.ToString() == "in")
+                    {
+                        heightInMeters = height * 0.0254;
+                    }
+
+                    double weightInKg = weight;
+                    if (cmbWeightUnit.SelectedItem.ToString() == "lb")
+                    {
+                        weightInKg = weight * 0.453592;
+                    }
+
+                    double bmi = weightInKg / (heightInMeters * heightInMeters);
 
                     // 顯示結果標籤
                     lblResult.Visible = true;

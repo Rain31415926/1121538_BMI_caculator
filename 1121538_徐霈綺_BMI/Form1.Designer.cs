@@ -33,6 +33,8 @@
             this.lblWeight = new System.Windows.Forms.Label();
             this.txtHeight = new System.Windows.Forms.TextBox();
             this.txtWeight = new System.Windows.Forms.TextBox();
+            this.cmbHeightUnit = new System.Windows.Forms.ComboBox();
+            this.cmbWeightUnit = new System.Windows.Forms.ComboBox();
             this.btnCalculate = new System.Windows.Forms.Button();
             this.lblResult = new System.Windows.Forms.Label();
             this.lblStatus = new System.Windows.Forms.Label();
@@ -55,9 +57,9 @@
             this.lblHeight.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.lblHeight.Location = new System.Drawing.Point(50, 90);
             this.lblHeight.Name = "lblHeight";
-            this.lblHeight.Size = new System.Drawing.Size(95, 24);
+            this.lblHeight.Size = new System.Drawing.Size(52, 24);
             this.lblHeight.TabIndex = 1;
-            this.lblHeight.Text = "身高 (cm):";
+            this.lblHeight.Text = "身高:";
             // 
             // lblWeight
             // 
@@ -65,25 +67,45 @@
             this.lblWeight.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.lblWeight.Location = new System.Drawing.Point(50, 150);
             this.lblWeight.Name = "lblWeight";
-            this.lblWeight.Size = new System.Drawing.Size(90, 24);
+            this.lblWeight.Size = new System.Drawing.Size(52, 24);
             this.lblWeight.TabIndex = 2;
-            this.lblWeight.Text = "體重 (kg):";
+            this.lblWeight.Text = "體重:";
             // 
             // txtHeight
             // 
             this.txtHeight.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.txtHeight.Location = new System.Drawing.Point(160, 87);
+            this.txtHeight.Location = new System.Drawing.Point(110, 87);
             this.txtHeight.Name = "txtHeight";
-            this.txtHeight.Size = new System.Drawing.Size(150, 33);
+            this.txtHeight.Size = new System.Drawing.Size(110, 33);
             this.txtHeight.TabIndex = 3;
             // 
             // txtWeight
             // 
             this.txtWeight.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.txtWeight.Location = new System.Drawing.Point(160, 147);
+            this.txtWeight.Location = new System.Drawing.Point(110, 147);
             this.txtWeight.Name = "txtWeight";
-            this.txtWeight.Size = new System.Drawing.Size(150, 33);
+            this.txtWeight.Size = new System.Drawing.Size(110, 33);
             this.txtWeight.TabIndex = 4;
+            // 
+            // cmbHeightUnit
+            // 
+            this.cmbHeightUnit.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbHeightUnit.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.cmbHeightUnit.FormattingEnabled = true;
+            this.cmbHeightUnit.Location = new System.Drawing.Point(230, 87);
+            this.cmbHeightUnit.Name = "cmbHeightUnit";
+            this.cmbHeightUnit.Size = new System.Drawing.Size(80, 32);
+            this.cmbHeightUnit.TabIndex = 9;
+            // 
+            // cmbWeightUnit
+            // 
+            this.cmbWeightUnit.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbWeightUnit.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.cmbWeightUnit.FormattingEnabled = true;
+            this.cmbWeightUnit.Location = new System.Drawing.Point(230, 147);
+            this.cmbWeightUnit.Name = "cmbWeightUnit";
+            this.cmbWeightUnit.Size = new System.Drawing.Size(80, 32);
+            this.cmbWeightUnit.TabIndex = 10;
             // 
             // btnCalculate
             // 
@@ -134,6 +156,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.AliceBlue;
             this.ClientSize = new System.Drawing.Size(400, 420);
+            this.Controls.Add(this.cmbWeightUnit);
+            this.Controls.Add(this.cmbHeightUnit);
             this.Controls.Add(this.lblAdvice);
             this.Controls.Add(this.lblStatus);
             this.Controls.Add(this.lblResult);
@@ -164,6 +188,8 @@
         private System.Windows.Forms.Label lblResult;
         private System.Windows.Forms.Label lblStatus;
         private System.Windows.Forms.Label lblAdvice;
+        private System.Windows.Forms.ComboBox cmbHeightUnit;
+        private System.Windows.Forms.ComboBox cmbWeightUnit;
     }
 }
 
