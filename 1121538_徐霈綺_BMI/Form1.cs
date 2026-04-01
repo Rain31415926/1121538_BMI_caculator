@@ -116,5 +116,20 @@ namespace _1121538_徐霈綺_BMI
                 MessageBox.Show("請輸入有效的數字", "輸入錯誤", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            txtHeight.Clear();
+            txtWeight.Clear();
+
+            cmbHeightUnit.SelectedIndex = 0;
+            cmbWeightUnit.SelectedIndex = 0;
+
+            lblResult.Visible = false;
+            lblStatus.Visible = false;
+            lblAdvice.Visible = false;
+
+            txtHeight.Focus();
+        }
     }
 }

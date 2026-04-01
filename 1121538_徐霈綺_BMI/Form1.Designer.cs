@@ -36,6 +36,7 @@
             this.cmbHeightUnit = new System.Windows.Forms.ComboBox();
             this.cmbWeightUnit = new System.Windows.Forms.ComboBox();
             this.btnCalculate = new System.Windows.Forms.Button();
+            this.btnClear = new System.Windows.Forms.Button();
             this.lblResult = new System.Windows.Forms.Label();
             this.lblStatus = new System.Windows.Forms.Label();
             this.lblAdvice = new System.Windows.Forms.Label();
@@ -117,11 +118,26 @@
             this.btnCalculate.ForeColor = System.Drawing.Color.White;
             this.btnCalculate.Location = new System.Drawing.Point(100, 220);
             this.btnCalculate.Name = "btnCalculate";
-            this.btnCalculate.Size = new System.Drawing.Size(260, 50);
+            this.btnCalculate.Size = new System.Drawing.Size(120, 50);
             this.btnCalculate.TabIndex = 5;
             this.btnCalculate.Text = "計 算";
             this.btnCalculate.UseVisualStyleBackColor = false;
             this.btnCalculate.Click += new System.EventHandler(this.btnCalculate_Click);
+            // 
+            // btnClear
+            // 
+            this.btnClear.BackColor = System.Drawing.Color.LightGray;
+            this.btnClear.FlatAppearance.BorderSize = 0;
+            this.btnClear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClear.Font = new System.Drawing.Font("微軟正黑體", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.btnClear.ForeColor = System.Drawing.Color.Black;
+            this.btnClear.Location = new System.Drawing.Point(240, 220);
+            this.btnClear.Name = "btnClear";
+            this.btnClear.Size = new System.Drawing.Size(120, 50);
+            this.btnClear.TabIndex = 11;
+            this.btnClear.Text = "清 除";
+            this.btnClear.UseVisualStyleBackColor = false;
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
             // 
             // lblResult
             // 
@@ -165,6 +181,7 @@
             this.Controls.Add(this.lblAdvice);
             this.Controls.Add(this.lblStatus);
             this.Controls.Add(this.lblResult);
+            this.Controls.Add(this.btnClear);
             this.Controls.Add(this.btnCalculate);
             this.Controls.Add(this.txtWeight);
             this.Controls.Add(this.txtHeight);
@@ -194,6 +211,7 @@
         private System.Windows.Forms.Label lblAdvice;
         private System.Windows.Forms.ComboBox cmbHeightUnit;
         private System.Windows.Forms.ComboBox cmbWeightUnit;
+        private System.Windows.Forms.Button btnClear;
     }
 }
 
