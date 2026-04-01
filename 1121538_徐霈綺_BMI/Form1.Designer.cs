@@ -44,47 +44,48 @@
             // lblTitle
             // 
             this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("微軟正黑體", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.lblTitle.Location = new System.Drawing.Point(150, 20);
+            this.lblTitle.Font = new System.Drawing.Font("微軟正黑體", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.lblTitle.ForeColor = System.Drawing.Color.MidnightBlue;
+            this.lblTitle.Location = new System.Drawing.Point(140, 25);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(160, 35);
+            this.lblTitle.Size = new System.Drawing.Size(185, 40);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "BMI 計算機";
             // 
             // lblHeight
             // 
             this.lblHeight.AutoSize = true;
-            this.lblHeight.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.lblHeight.Location = new System.Drawing.Point(50, 90);
+            this.lblHeight.Font = new System.Drawing.Font("微軟正黑體", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.lblHeight.Location = new System.Drawing.Point(60, 100);
             this.lblHeight.Name = "lblHeight";
-            this.lblHeight.Size = new System.Drawing.Size(52, 24);
+            this.lblHeight.Size = new System.Drawing.Size(59, 26);
             this.lblHeight.TabIndex = 1;
             this.lblHeight.Text = "身高:";
             // 
             // lblWeight
             // 
             this.lblWeight.AutoSize = true;
-            this.lblWeight.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.lblWeight.Location = new System.Drawing.Point(50, 150);
+            this.lblWeight.Font = new System.Drawing.Font("微軟正黑體", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.lblWeight.Location = new System.Drawing.Point(60, 160);
             this.lblWeight.Name = "lblWeight";
-            this.lblWeight.Size = new System.Drawing.Size(52, 24);
+            this.lblWeight.Size = new System.Drawing.Size(59, 26);
             this.lblWeight.TabIndex = 2;
             this.lblWeight.Text = "體重:";
             // 
             // txtHeight
             // 
             this.txtHeight.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.txtHeight.Location = new System.Drawing.Point(110, 87);
+            this.txtHeight.Location = new System.Drawing.Point(125, 97);
             this.txtHeight.Name = "txtHeight";
-            this.txtHeight.Size = new System.Drawing.Size(110, 33);
+            this.txtHeight.Size = new System.Drawing.Size(130, 33);
             this.txtHeight.TabIndex = 3;
             // 
             // txtWeight
             // 
             this.txtWeight.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.txtWeight.Location = new System.Drawing.Point(110, 147);
+            this.txtWeight.Location = new System.Drawing.Point(125, 157);
             this.txtWeight.Name = "txtWeight";
-            this.txtWeight.Size = new System.Drawing.Size(110, 33);
+            this.txtWeight.Size = new System.Drawing.Size(130, 33);
             this.txtWeight.TabIndex = 4;
             // 
             // cmbHeightUnit
@@ -92,7 +93,7 @@
             this.cmbHeightUnit.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbHeightUnit.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.cmbHeightUnit.FormattingEnabled = true;
-            this.cmbHeightUnit.Location = new System.Drawing.Point(230, 87);
+            this.cmbHeightUnit.Location = new System.Drawing.Point(265, 97);
             this.cmbHeightUnit.Name = "cmbHeightUnit";
             this.cmbHeightUnit.Size = new System.Drawing.Size(80, 32);
             this.cmbHeightUnit.TabIndex = 9;
@@ -102,19 +103,21 @@
             this.cmbWeightUnit.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbWeightUnit.Font = new System.Drawing.Font("微軟正黑體", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.cmbWeightUnit.FormattingEnabled = true;
-            this.cmbWeightUnit.Location = new System.Drawing.Point(230, 147);
+            this.cmbWeightUnit.Location = new System.Drawing.Point(265, 157);
             this.cmbWeightUnit.Name = "cmbWeightUnit";
             this.cmbWeightUnit.Size = new System.Drawing.Size(80, 32);
             this.cmbWeightUnit.TabIndex = 10;
             // 
             // btnCalculate
             // 
-            this.btnCalculate.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.btnCalculate.BackColor = System.Drawing.Color.CornflowerBlue;
+            this.btnCalculate.FlatAppearance.BorderSize = 0;
             this.btnCalculate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCalculate.Font = new System.Drawing.Font("微軟正黑體", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.btnCalculate.Location = new System.Drawing.Point(110, 210);
+            this.btnCalculate.ForeColor = System.Drawing.Color.White;
+            this.btnCalculate.Location = new System.Drawing.Point(100, 220);
             this.btnCalculate.Name = "btnCalculate";
-            this.btnCalculate.Size = new System.Drawing.Size(240, 45);
+            this.btnCalculate.Size = new System.Drawing.Size(260, 50);
             this.btnCalculate.TabIndex = 5;
             this.btnCalculate.Text = "計 算";
             this.btnCalculate.UseVisualStyleBackColor = false;
@@ -124,7 +127,7 @@
             // 
             this.lblResult.AutoSize = true;
             this.lblResult.Font = new System.Drawing.Font("微軟正黑體", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.lblResult.Location = new System.Drawing.Point(50, 280);
+            this.lblResult.Location = new System.Drawing.Point(60, 290);
             this.lblResult.Name = "lblResult";
             this.lblResult.Size = new System.Drawing.Size(107, 26);
             this.lblResult.TabIndex = 6;
@@ -134,7 +137,7 @@
             // 
             this.lblStatus.AutoSize = true;
             this.lblStatus.Font = new System.Drawing.Font("微軟正黑體", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.lblStatus.Location = new System.Drawing.Point(50, 320);
+            this.lblStatus.Location = new System.Drawing.Point(60, 330);
             this.lblStatus.Name = "lblStatus";
             this.lblStatus.Size = new System.Drawing.Size(76, 26);
             this.lblStatus.TabIndex = 7;
@@ -143,11 +146,11 @@
             // lblAdvice
             // 
             this.lblAdvice.AutoSize = true;
-            this.lblAdvice.Font = new System.Drawing.Font("微軟正黑體", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.lblAdvice.Location = new System.Drawing.Point(50, 360);
-            this.lblAdvice.MaximumSize = new System.Drawing.Size(350, 0);
+            this.lblAdvice.Font = new System.Drawing.Font("微軟正黑體", 12.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.lblAdvice.Location = new System.Drawing.Point(60, 370);
+            this.lblAdvice.MaximumSize = new System.Drawing.Size(360, 0);
             this.lblAdvice.Name = "lblAdvice";
-            this.lblAdvice.Size = new System.Drawing.Size(89, 20);
+            this.lblAdvice.Size = new System.Drawing.Size(83, 22);
             this.lblAdvice.TabIndex = 8;
             this.lblAdvice.Text = "健康建議: ";
             // 
@@ -156,7 +159,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.AliceBlue;
-            this.ClientSize = new System.Drawing.Size(460, 500);
+            this.ClientSize = new System.Drawing.Size(460, 480);
             this.Controls.Add(this.cmbWeightUnit);
             this.Controls.Add(this.cmbHeightUnit);
             this.Controls.Add(this.lblAdvice);
