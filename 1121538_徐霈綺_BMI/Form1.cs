@@ -15,6 +15,10 @@ namespace _1121538_徐霈綺_BMI
         public Form1()
         {
             InitializeComponent();
+
+            // 讓使用者可以使用鍵盤操作
+            this.AcceptButton = btnCalculate; // 綁定 Enter 鍵為計算
+            this.ActiveControl = txtHeight;    // 預設游標停留在身高輸入框
         }
 
         private void btnCalculate_Click(object sender, EventArgs e)
