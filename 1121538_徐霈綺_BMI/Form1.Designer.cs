@@ -45,7 +45,7 @@
             // 
             this.lblTitle.AutoSize = true;
             this.lblTitle.Font = new System.Drawing.Font("微軟正黑體", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.lblTitle.Location = new System.Drawing.Point(120, 20);
+            this.lblTitle.Location = new System.Drawing.Point(150, 20);
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(160, 35);
             this.lblTitle.TabIndex = 0;
@@ -112,9 +112,9 @@
             this.btnCalculate.BackColor = System.Drawing.Color.LightSkyBlue;
             this.btnCalculate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCalculate.Font = new System.Drawing.Font("微軟正黑體", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
-            this.btnCalculate.Location = new System.Drawing.Point(100, 210);
+            this.btnCalculate.Location = new System.Drawing.Point(110, 210);
             this.btnCalculate.Name = "btnCalculate";
-            this.btnCalculate.Size = new System.Drawing.Size(200, 45);
+            this.btnCalculate.Size = new System.Drawing.Size(240, 45);
             this.btnCalculate.TabIndex = 5;
             this.btnCalculate.Text = "計 算";
             this.btnCalculate.UseVisualStyleBackColor = false;
@@ -145,6 +145,7 @@
             this.lblAdvice.AutoSize = true;
             this.lblAdvice.Font = new System.Drawing.Font("微軟正黑體", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.lblAdvice.Location = new System.Drawing.Point(50, 360);
+            this.lblAdvice.MaximumSize = new System.Drawing.Size(350, 0);
             this.lblAdvice.Name = "lblAdvice";
             this.lblAdvice.Size = new System.Drawing.Size(89, 20);
             this.lblAdvice.TabIndex = 8;
@@ -155,7 +156,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.AliceBlue;
-            this.ClientSize = new System.Drawing.Size(400, 420);
+            this.ClientSize = new System.Drawing.Size(460, 500);
             this.Controls.Add(this.cmbWeightUnit);
             this.Controls.Add(this.cmbHeightUnit);
             this.Controls.Add(this.lblAdvice);
