@@ -36,6 +36,7 @@
             this.btnCalculate = new System.Windows.Forms.Button();
             this.lblResult = new System.Windows.Forms.Label();
             this.lblStatus = new System.Windows.Forms.Label();
+            this.lblAdvice = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // lblTitle
@@ -117,12 +118,23 @@
             this.lblStatus.TabIndex = 7;
             this.lblStatus.Text = "狀態: ";
             // 
+            // lblAdvice
+            // 
+            this.lblAdvice.AutoSize = true;
+            this.lblAdvice.Font = new System.Drawing.Font("微軟正黑體", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.lblAdvice.Location = new System.Drawing.Point(50, 360);
+            this.lblAdvice.Name = "lblAdvice";
+            this.lblAdvice.Size = new System.Drawing.Size(89, 20);
+            this.lblAdvice.TabIndex = 8;
+            this.lblAdvice.Text = "健康建議: ";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.AliceBlue;
-            this.ClientSize = new System.Drawing.Size(400, 400);
+            this.ClientSize = new System.Drawing.Size(400, 420);
+            this.Controls.Add(this.lblAdvice);
             this.Controls.Add(this.lblStatus);
             this.Controls.Add(this.lblResult);
             this.Controls.Add(this.btnCalculate);
@@ -151,6 +163,7 @@
         private System.Windows.Forms.Button btnCalculate;
         private System.Windows.Forms.Label lblResult;
         private System.Windows.Forms.Label lblStatus;
+        private System.Windows.Forms.Label lblAdvice;
     }
 }
 
